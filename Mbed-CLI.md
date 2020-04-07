@@ -1,17 +1,17 @@
 # Install mbed cli in windows
 
 1. download [installer](https://github.com/ARMmbed/mbed-cli-windows-installer/releases/tag/v0.4.10) & install
-1. import project
+2. import project
 ```txt
 C:¥mbed>mbed import https://developer.mbed.org/teams/mbed-os-examples/code/mbed-os-example-blinky
 C:¥>cd mbed
 ```
-1. edit mbed_settings.py
+3. edit mbed_settings.py
 ```py
 # GCC ARM
 GCC_ARM_PATH = "C:\Program Files (x86)\GNU Tools ARM Embedded\6 2017-q2-update\bin"
 ```
-1. compile
+4. compile
 ```txt
 C:¥mbed>mbed import https://developer.mbed.org/teams/mbed-os-examples/code/mbed-os-example-blinky
 C:¥>cd mbed
