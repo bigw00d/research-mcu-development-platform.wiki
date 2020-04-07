@@ -20,3 +20,8 @@ C:¥mbed¥mbed-os-example-blinky>mbed target LPC1768
 C:¥mbed¥mbed-os-example-blinky>mbed toolchain GCC_ARM
 C:¥mbed¥mbed-os-example-blinky>mbed compile
 ```
+
+## references
+
+1. [mbed CLIをWindowsで使ってみる（環境構築編）](https://os.mbed.com/users/ytsuboi/notebook/ja-setup-mbed-cli-on-windows/)
+1. [mbed cli(github)](https://github.com/ARMmbed/mbed-cli)
