@@ -19,6 +19,7 @@ C:¥mbed¥mbed-os-example-blinky>mbed config root .
 C:¥mbed¥mbed-os-example-blinky>mbed target LPC1768
 C:¥mbed¥mbed-os-example-blinky>mbed toolchain GCC_ARM
 C:¥mbed¥mbed-os-example-blinky>mbed compile
+C:¥mbed¥mbed-os-example-blinky>copy BUILD\LPC1768\GCC_ARM\mbed-os-example-blinky.bin D:\
 ```
 
 ## references
