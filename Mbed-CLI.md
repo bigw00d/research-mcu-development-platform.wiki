@@ -1,4 +1,4 @@
-# Install mbed cli in windows
+# Quick start mbed cli in windows
 
 1. download [installer](https://github.com/ARMmbed/mbed-cli-windows-installer/releases/tag/v0.4.10) & install
 2. import project
