@@ -1,3 +1,3 @@
 # Platform tips
 
-* [[install mbed-cli in windows|Mbed CLI]]
+* [[Quick start mbed-cli in windows|Mbed CLI]]
