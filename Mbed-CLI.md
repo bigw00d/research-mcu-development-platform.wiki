@@ -13,8 +13,6 @@ GCC_ARM_PATH = "C:\Program Files (x86)\GNU Tools ARM Embedded\6 2017-q2-update\b
 ```
 4. compile
 ```txt
-C:¥mbed>mbed import https://developer.mbed.org/teams/mbed-os-examples/code/mbed-os-example-blinky
-C:¥>cd mbed
 C:¥mbed¥mbed-os-example-blinky>mbed config root .
 C:¥mbed¥mbed-os-example-blinky>mbed target LPC1768
 C:¥mbed¥mbed-os-example-blinky>mbed toolchain GCC_ARM
